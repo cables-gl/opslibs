@@ -9,7 +9,6 @@ export default () => {
         {
             entry: "./src/index.js",
             mode: "development",
-            devtool: "source-map",
             performance: {
                 maxEntrypointSize: 2500000,
                 maxAssetSize: 2500000
