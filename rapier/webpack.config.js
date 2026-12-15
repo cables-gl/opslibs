@@ -8,7 +8,7 @@ export default () => {
     return [
         {
             entry: "./src/index.js",
-            mode: "development",
+            mode: "production",
             performance: {
                 maxEntrypointSize: 2500000,
                 maxAssetSize: 2500000
